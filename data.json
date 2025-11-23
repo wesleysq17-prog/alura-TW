@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Python",
+    "descrição": "O python é a linguagem da IA",
+    "link": "https://docs.python.org/pt-br/3/"
+  },
+  {
+    "nome": "HTML",
+    "descrição": "O HTML é a linguagem da Web",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/HTML"
+  },
+  {
+    "nome": "JavaScript",
+    "descrição": "Linguagem de programação para interatividade web",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "nome": "CSS",
+    "descrição": "Linguagem para estilização de páginas web",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/CSS"
+  },
+  {
+    "nome": "Java",
+    "descrição": "Linguagem multiplataforma orientada a objetos",
+    "link": "https://www.java.com/pt-BR/"
+  },
+  {
+    "nome": "C#",
+    "descrição": "Linguagem da Microsoft para desenvolvimento .NET",
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "nome": "PHP",
+    "descrição": "Linguagem para desenvolvimento web do lado do servidor",
+    "link": "https://www.php.net/"
+  },
+  {
+    "nome": "Swift",
+    "descrição": "Linguagem da Apple para desenvolvimento iOS/macOS",
+    "link": "https://www.swift.org/"
+  },
+  {
+    "nome": "Kotlin",
+    "descrição": "Linguagem moderna para Android e desenvolvimento multiplataforma",
+    "link": "https://kotlinlang.org/"
+  },
+  {
+    "nome": "Ruby",
+    "descrição": "Linguagem dinâmica focada em simplicidade e produtividade",
+    "link": "https://www.ruby-lang.org/pt/"
+  },
+  {
+    "nome": "Go",
+    "descrição": "Linguagem eficiente desenvolvida pelo Google para sistemas escaláveis",
+    "link": "https://go.dev/"
+  },
+  {
+    "nome": "Rust",
+    "descrição": "Linguagem de baixo nível com foco em segurança e desempenho",
+    "link": "https://www.rust-lang.org/pt-BR"
+  }
+]

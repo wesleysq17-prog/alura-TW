@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>Imersão TW/Alura - Dev IA</title>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <span class="logo-icon">Target</span>
+        alura <span class="light">imersões</span>
+    </div>
+</nav>
+
+<header class="hero-section">
+    <div class="hero-content">
+        <h1 class="hero-title">
+            Aprenda na prática com as <span class="highlight">Imersões da Alura</span>
+        </h1>
+        <p class="hero-text">
+            Mergulhe em tecnologia, aprenda com projetos reais e conecte-se com uma comunidade engajada.
+            É a sua chance de impulsionar a sua carreira com a maior escola online de tecnologia do país.
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="main-search-input" placeholder="O que você quer aprender? (Ex: Python, Java...)">
+            <button onclick="iniciarBusca()">BUSCAR</button>
+        </div>
+    </div>
+
+    <div class="hero-image-container">
+        <img src="https://www.alura.com.br/assets/img/home/homeNova/ilustra-alura-escafandro.1685458269.svg" alt="Mergulhador Alura" class="floating-image">
+    </div>
+</header>
+
+<main>
+    <h3 class="results-title">Resultados da Pesquisa</h3>
+
+    <section class="card-container">
+    </section>
+</main>
+
+<footer>
+    <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="https://www.alura.com.br/imersao?srsltid=AfmBOoqZa-OAz9t4Lv8rAY-7_JjaEB8w5yRxgaIP6SuAufZwSWvCmny6">Alura</a></li>
+    </ul>
+    <p class="footer-copy">TW/Alura - Imersão Dev com Google Gemini</p>
+</footer>
+
+<div class="chat-widget">
+    <button id="chat-toggle-btn" onclick="toggleChat()">
+        🤖
+    </button>
+
+    <div class="chat-window" id="chat-window">
+        <div class="chat-header">
+            <span>IA Assistant v4.0</span>
+            <button onclick="toggleChat()" class="close-chat">✖</button>
+        </div>
+
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot-message">
+                Olá! Sou sua IA de suporte. Pergunte-me sobre Python, Java, ou qualquer linguagem da nossa lista!
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Digite sua dúvida..." onkeypress="handleChatKey(event)">
+            <button onclick="enviarMensagemChat()">➤</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
